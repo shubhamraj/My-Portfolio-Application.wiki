@@ -1,2 +1,2 @@
-##Home Page
+Home Page
 The HOMEPAGE contain professional information about programmer. It's contain snapshot of experience and skills. Header and Footer part is constantly set in homepage. so overall the homepage is displayed the details about the profile.
